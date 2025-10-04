@@ -1,0 +1,54 @@
+
+.rel{
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+    position: relative;
+    div{
+        font-size: 36px;
+        font-weight: 800;
+    }
+}
+.absolute{
+    background-color: brown;
+    width: 150px;
+    height: 150px;
+     position: absolute;
+     bottom: 150px;
+     right: 250px;
+    
+   
+}
+.per{
+    position: relative;
+    border: 4px solid red;
+    height: 250px;
+
+}
+.fix{
+background-color: blueviolet;
+width: 150px;
+height: 150px;
+position: fixed;
+bottom: 0;
+right: 0;
+top: 100;
+right: 150;
+}
+p{
+    font-size: 56px;
+}
+.stiky{
+    position: sticky;
+    top: 0;
+    background-color: black;
+    height: 150px;
+    width: 150px;
+    z-index: 5;
+}
+
+.stiky2{
+    position: sticky;
+    top: 100px;
+    background-color: aquamarine;
+}
