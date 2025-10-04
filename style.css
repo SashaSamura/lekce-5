@@ -1,0 +1,29 @@
+.container{
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+.foto{
+border-radius: 50%;
+height: 80px;
+width: 80px;
+
+}
+.section{
+    margin-right: 20px;
+align-items: center;
+width: 200px;
+height: auto;
+border: 2px solid black;
+display: flex;
+flex-direction: column;
+padding: 10px;
+text-align: center;
+max-width: 200px;
+
+}
+.title1{
+    text-align: center;
+}
